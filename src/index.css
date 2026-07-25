@@ -1,0 +1,47 @@
+/* Global reset — component styles live in App.css */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  min-width: 320px;
+  background: #080b16;
+}
+
+::selection {
+  background: rgba(139, 123, 247, 0.35);
+}
+
+/* Scrollbars that match the theme */
+* {
+  scrollbar-width: thin;
+  scrollbar-color: rgba(139, 145, 200, 0.35) transparent;
+}
+*::-webkit-scrollbar {
+  width: 9px;
+  height: 9px;
+}
+*::-webkit-scrollbar-track {
+  background: transparent;
+}
+*::-webkit-scrollbar-thumb {
+  background: rgba(139, 145, 200, 0.35);
+  border-radius: 99px;
+}
+*::-webkit-scrollbar-thumb:hover {
+  background: rgba(139, 145, 200, 0.55);
+}
+
+:focus-visible {
+  outline: 2px solid #8b7bf7;
+  outline-offset: 2px;
+  border-radius: 6px;
+}
